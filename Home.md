@@ -1,4 +1,4 @@
-_see a problem with this page? [edit it](_edit) yourself or post an [issue](https://github.com/richfitz/rc2016/issues/new)_
+_see a problem with this page? [edit it](Home/_edit) yourself or post an [issue](https://github.com/richfitz/rc2016/issues/new)_
 
 # Packages
 
