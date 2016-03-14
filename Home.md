@@ -8,6 +8,12 @@ We're going to use `devtools` to make a number of things simpler, especially acr
 install.packages("devtools")
 ```
 
+For using R and C++ together we're going to use the `Rcpp` package, which can be installed with
+
+```
+install.packages("Rcpp")
+```
+
 # Compilers
 
 Even if you have Visual Studio installed, you will need to install a new compiler.  This is because packages compiled to work with R must be compiled with the same compiler that R was compiled with, and R does not compile under Visual Studio.
