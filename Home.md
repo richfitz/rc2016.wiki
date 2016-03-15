@@ -1,5 +1,24 @@
 _see a problem with this page? [edit it](Home/_edit) yourself or post an [issue](https://github.com/richfitz/rc2016/issues/new)_
 
+# Are you OK?
+
+If the commands below work for you, then you're set up correctly
+
+```r
+path <- tempfile()
+dir.create(path)
+devtools::with_lib(path, {
+  devtools::install_github("richfitz/rc2016@install", force=TRUE)
+  library(rc2016)
+})
+```
+
+which should print
+
+```
+Everything looks good to me
+```
+
 # Packages
 
 We're going to use `devtools` to make a number of things simpler, especially across different platforms.  Please install it beforehand with (from R)
