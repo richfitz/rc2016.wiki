@@ -32,7 +32,7 @@ Download [Rtools](https://cran.r-project.org/bin/windows/Rtools/).  You'll need 
 
 * do not change the installation path of `c:\Rtools`.  In particular, you really need not to have spaces here or things will break.
 * accept the defaults in the "select components" stage
-* in the "select additional tasks" step, the box "Edit the system PATH" may be ticked.  The important thing is that `c:\Rtools\bin` and `c:\Rtools\gcc-4.6.3\bin` appear close to the beginning of this list.
+* in the "select additional tasks" step, the box "Edit the system PATH" may be ticked.  The important thing is that `c:\Rtools\bin` and `c:\Rtools\gcc-4.6.3\bin` appear close to the beginning of this list (the exact gcc version may vary).
 
 ## Mac
 
