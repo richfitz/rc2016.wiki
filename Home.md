@@ -8,7 +8,7 @@ If the commands below work for you, then you're set up correctly
 path <- tempfile()
 dir.create(path)
 devtools::with_lib(path, {
-  devtools::install_github("richfitz/rc2016@install", force=TRUE)
+  devtools::install_github("richfitz/rc2016@install")
   library(rc2016)
 })
 ```
