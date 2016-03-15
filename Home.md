@@ -42,7 +42,9 @@ Next, you need to make the command line tools available.  This _also_ changes be
 
 Some instructions covering various versions are [here](http://stackoverflow.com/a/9329325), but hopefully this will work (from the terminal):
 
-*` xcode-select --install`
+```
+xcode-select --install
+```
 
 **NOTE**: You will see documentation from apple saying "you don't need to install command line tools if you have installed Xcode".  This is a lie.
 
