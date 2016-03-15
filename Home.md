@@ -19,6 +19,16 @@ which should print
 Everything looks good to me
 ```
 
+A warning saying
+
+```
+Warning message:
+'devtools::with_lib' is deprecated.
+Use 'withr::with_libpaths' instead.
+```
+
+is fine.
+
 # Packages
 
 We're going to use `devtools` to make a number of things simpler, especially across different platforms.  Please install it beforehand with (from R)
