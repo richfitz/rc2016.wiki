@@ -132,6 +132,8 @@ pi_sample <- function(n) {
 
 # install from github
 
+https://github.com/richfitz/testing/blob/master/R/pi.R
+
 ```
 devtools::install_github("richfitz/testing")
 ```
