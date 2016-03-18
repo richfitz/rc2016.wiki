@@ -129,3 +129,9 @@ pi_sample <- function(n) {
   4 * tot / n
 }
 ```
+
+# install from github
+
+```
+devtools::install_github("richfitz/testing")
+```
