@@ -71,3 +71,19 @@ devtools::create("~/Documents/testing2")
 setwd("~/Documents/testing2")
 devtools::use_rcpp()
 ```
+
+In an R file in R/
+
+```r
+#' @useDynLib testing
+#' @import Rcpp
+NULL
+```
+
+Then run
+
+```
+devtools::document()
+# should see "Writing NAMESPACE" the first time
+devtools::load_all()
+```
