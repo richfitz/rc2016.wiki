@@ -27,6 +27,8 @@ We're going to use `devtools` to make a number of things simpler, especially acr
 install.packages("devtools")
 ```
 
+which will also install a number of dependencies including `withr`.
+
 For using R and C++ together we're going to use the `Rcpp` package, which can be installed with
 
 ```
@@ -69,4 +71,4 @@ xcode-select --install
 
 ## Linux
 
-You're probably good to go already.
+You're probably good to go already.  If you have problems installing devtools, read the logs carefully as they will probably indicate what system packages you need to install (they will likely be things like `libcurl4-openssl-dev`).
