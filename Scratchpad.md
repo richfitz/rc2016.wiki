@@ -18,6 +18,12 @@ SEXP hello_world() {
 ```
 
 ```
+dyn.load("hello.so") # or dyn.load("hello.dll") on windows
+.Call("hello_world", PACKAGE="hello")
+dyn.unload("hello.so") # or hello.dll on windows
+```
+
+```
 SEXP hello_world2(SEXP n) {
   int nn = INTEGER(n)[0];
   SEXP ret = PROTECT(allocVector(REALSXP, nn));
