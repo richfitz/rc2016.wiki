@@ -7,7 +7,7 @@ If the commands below work for you, then you're set up correctly
 ```r
 path <- tempfile()
 dir.create(path)
-devtools::with_lib(path, {
+withr::with_libpaths(path, {
   devtools::install_github("richfitz/rc2016@install")
   library(rc2016)
 })
@@ -18,16 +18,6 @@ which should print
 ```
 Everything looks good to me
 ```
-
-A warning saying
-
-```
-Warning message:
-'devtools::with_lib' is deprecated.
-Use 'withr::with_libpaths' instead.
-```
-
-is fine - it just means your version of devtools is nice and current and you would in a future version use `withr::with_libpaths` rather than `devtools::with_lib`.
 
 # Packages
 
