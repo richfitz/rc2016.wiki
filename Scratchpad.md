@@ -41,7 +41,7 @@ SEXP hello_world2(SEXP n) {
 ```
 
 ```
-SEXP hello_world2(SEXP n) {
+SEXP hello_world3(SEXP n) {
   if (LENGTH(n) != 1) {
     error("expected a scalar for n");
   }
