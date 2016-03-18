@@ -39,3 +39,27 @@ SEXP hello_world2(SEXP n) {
   return ret;
 }
 ```
+
+```
+SEXP hello_world2(SEXP n) {
+  if (LENGTH(n) != 1) {
+    error("expected a scalar for n");
+  }
+  n = PROTECT(coerceVector(n, INTSXP));
+  int nn = INTEGER(n)[0];
+  if (nn == NA_INTEGER) {
+    error("n must not be missing");
+  }
+  SEXP ret = PROTECT(allocVector(REALSXP, nn));
+  double *r = REAL(ret);
+  
+  GetRNGstate();
+  for (int i = 0; i < nn; ++i) {
+    r[i] = rcauchy(0, 1);
+  }
+  PutRNGstate();
+  
+  UNPROTECT(2);
+  return ret;
+}
+```
