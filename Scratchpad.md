@@ -114,3 +114,18 @@ Rcpp::NumericVector hello_world4(int n) {
   return Rcpp::rcauchy(n, 0, 1);
 }
 ```
+
+# Estimating pi
+
+```r
+pi_sample <- function(n) {
+  tot <- 1L
+  for (i in seq_len(n)) {
+    xy <- runif(2L)
+    if (sum(xy * xy) <= 1) {
+      tot <- tot + 1
+    }
+  }
+  4 * tot / n
+}
+```
