@@ -63,3 +63,11 @@ SEXP hello_world3(SEXP n) {
   return ret;
 }
 ```
+
+# Creating packages
+
+```
+devtools::create("~/Documents/testing2")
+setwd("~/Documents/testing2")
+devtools::use_rcpp()
+```
